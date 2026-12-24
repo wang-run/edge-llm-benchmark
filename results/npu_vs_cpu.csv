@@ -1,0 +1,5 @@
+item,npu_rkllm_w8a8,cpu_llamacpp_q8_0_4xA76
+prefill_132tok_ms,476.75,1592.6
+prefill_tok_per_s,276.87,82.89
+self_measured_ttft_ms,482.78,
+decode_tok_per_s,13.96,13.45

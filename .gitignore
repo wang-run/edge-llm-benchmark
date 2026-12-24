@@ -1,0 +1,5 @@
+build/
+*.rkllm
+*.gguf
+*.so
+*.log

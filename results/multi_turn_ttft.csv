@@ -1,0 +1,5 @@
+round,resend_prefill_tok,resend_ttft_ms,noclear_prefill_tok,noclear_ttft_ms,keep_prefill_tok,keep_ttft_ms
+1,30,128.9,30,126.7,30,131.4
+2,110,376.8,80,302.7,26,133.0
+3,194,708.7,84,343.0,40,161.7
+6,441,1533.7,69,370.8,21,146.5
